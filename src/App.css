@@ -1,0 +1,11 @@
+/* App specific styles can go here if needed, but we'll try to use modules */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  padding-bottom: var(--spacing-xxl);
+}
